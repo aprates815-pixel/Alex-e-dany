@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Para Dany, minha pangona</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Georgia', serif;
+      background: linear-gradient(180deg, #fff5f7, #fdecef);
+      color: #4a2c2a;
+    }
+
+    header {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 2rem;
+      background: url('https://images.unsplash.com/photo-1520974735194-6c3a7a58f9d0') center/cover no-repeat;
+    }
+
+    header .box {
+      background: rgba(255,255,255,0.88);
+      padding: 3rem 2rem;
+      border-radius: 18px;
+      max-width: 720px;
